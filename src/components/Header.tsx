@@ -16,8 +16,8 @@ export function Header() {
   return (
     <header className="fixed top-0 left-0 right-0 z-50 bg-white/90 backdrop-blur-sm">
       <div className="max-w-[1500px] mx-auto px-[6vw] md:px-[4vw] flex items-center justify-between h-20 md:h-24">
-        <Link href="/" className="font-serif text-xl md:text-2xl font-bold tracking-tight">
-          Studio Miolla
+        <Link href="/" className="text-base md:text-xl font-serif font-bold tracking-[0.2em] uppercase text-foreground">
+          Studio <span className="text-muted mx-0.5">·</span> Miolla
         </Link>
 
         {/* Desktop nav */}

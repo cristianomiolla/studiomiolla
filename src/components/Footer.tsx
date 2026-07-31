@@ -7,7 +7,9 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-3 gap-12 md:gap-8">
           {/* Brand */}
           <div>
-            <p className="font-serif text-xl font-bold mb-4">Studio Miolla</p>
+            <p className="text-base md:text-xl font-serif font-bold tracking-[0.2em] uppercase text-foreground mb-4">
+              Studio <span className="text-muted mx-0.5">·</span> Miolla
+            </p>
             <p className="text-muted text-sm leading-relaxed max-w-xs">
               Consulenza fiscale e del lavoro.
               <br />

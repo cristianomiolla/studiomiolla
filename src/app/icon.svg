@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <!-- Background -->
+  <rect width="512" height="512" rx="64" fill="#1a1a1a"/>
+
+  <!-- Clip to rounded rect -->
+  <defs>
+    <clipPath id="clip">
+      <rect width="512" height="512" rx="64"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <!-- S - oversized, bleeds off left and bottom edge -->
+    <text x="60" y="340" font-family="'Georgia', 'Times New Roman', serif" font-size="340" font-weight="700" fill="#ffffff">S</text>
+
+    <!-- Interpunto - larger -->
+    <circle cx="275" cy="280" r="20" fill="#888888"/>
+
+    <!-- M - oversized, bleeds off right edge -->
+    <text x="295" y="340" font-family="'Georgia', 'Times New Roman', serif" font-size="340" font-weight="700" fill="#ffffff">M</text>
+  </g>
+</svg>
